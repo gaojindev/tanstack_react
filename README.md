@@ -74,4 +74,4 @@ If you have any inputs or suggestions, add them as an [Issues](https://github.co
 
 ## 🙎‍♂️ Maintained by
 
-- @Felix Fernando | [Github](https://github.com/FelixFern) | [LinkedIn](https://www.linkedin.com/in/felix-fern/)
+- Gaojin
